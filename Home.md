@@ -1,2 +1,1 @@
-Welcome to the Template wiki!
-efkmowmfpsaedf
+Welcome to the POC_3D wiki!

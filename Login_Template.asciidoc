@@ -1,0 +1,24 @@
+= Login Template
+José María Espín Jiménez
+:description: Information about the Unity Login Template
+:toc:
+
+== Description
+This section contains a briefly explanation about the Login Template from the Metaverse Project.
+There are two different Login templates, both maintain the same structure with the only difference that one uses
+a generic connection with a private server for authentication and the other uses Azure Playfab as user manager.
+
+== Template Structure
+* *Main Camera* : This is the Main Camera of the scene. It shows the Login UI.
+* *Directional Light* : The lights of the scenes. Because this is a UI Scene, it can be removed if not needed.
+* *Canvas* : This UI canvas contains the elements of the Login UI. It renders text, inputs and buttons.
+* *LoginManager* : 
+* *PanelManager* : 
+
+== Login Manager
+
+== Panel Manager
+
+== Login Panel
+This GameObject contains the Login Script and the Login visual elements like the Email input or the Submit Button.
+The Login Script connects with the 
