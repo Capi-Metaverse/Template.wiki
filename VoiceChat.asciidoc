@@ -1,4 +1,0 @@
-= Voice Chat 
-Antonio Manuel Aguilera Ruiz
-:description: Information about the Voice Chat and how it's implemented in our project.
-:toc:

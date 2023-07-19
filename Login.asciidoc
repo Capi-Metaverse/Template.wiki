@@ -1,4 +1,7 @@
-*Login*
+
+:toc:
+
+toc::[]
 
 The login has a common (visual) interface for all the components that form it and a common (code) interface for the reuse of functions.
 
@@ -11,6 +14,7 @@ The login has a common (visual) interface for all the components that form it an
 
 These methods are intended to be adaptable to the Login tool you want to use, be it PlayFab, an external server or an internal server.
 
+== Login with PlayFab
 Next we are going to see how it works and the different parts which form our *login using PlayFab*.
 
 We use as main Script LoginPlayFab which inherits from the ILongin interface, LoginPlayFab contains all the necessary calls to Playfab, so that the users can log in, the main functions that this Script contains are:
@@ -27,5 +31,6 @@ We have an interface division, based on specific prefabs for each section that m
 
 - PanelResetPass: this prefab contains the RessetPasswordScipt, which calls the OnRest function of the PlayFab script.
 
+image::Images/LoginIMG.png[]
 *To switch between the use of PlayFab to another server, it is necessary to create a new script that contains the functionality you need, similar to LoginPlayFab, once this is done, in the functions of each prefab add an else or change the code to adapt it to what is needed.
 image*

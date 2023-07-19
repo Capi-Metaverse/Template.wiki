@@ -1,10 +1,14 @@
-*Lobby*
 
+:toc:
+
+toc::[]
 In the Lobby section is where we connect to our Phothon Fusion server, it is formed by 2 panels (LobbyPanel and RoomPanel), 
 a script that controls the changes between them called PanelLobbyManager and a script that controls the functionality of the whole Lobby called LobbyManager.
 
 LobbyManager: Here are different functions that are used in the different parts of the Lobby (LobbyPanel and RoomPanel).
 
+image::Images/LobbyIMG.png[]
+== LobbyPanel
 The main ones to highlight used by LobbyPanel are:
 
     * OnCreateSession: Creates a session with the props or features you pass to it.
@@ -12,6 +16,7 @@ The main ones to highlight used by LobbyPanel are:
     * SetSessionList: Shows, through a prefab, the name of the session created inside a container,
     when you click on this prefab, it joins the room.
 
+== RoomPanel
 The highlights in RoomPanel are:
 
     * SpawnPlayerItem: Generates a prefab which allows you to choose a character.
