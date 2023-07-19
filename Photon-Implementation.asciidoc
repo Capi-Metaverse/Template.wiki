@@ -23,7 +23,7 @@ They consist of a scenario to which various elements known as game objects are a
 The following image shows the flowchart of the application:
 
 .Flowchart of the application
-image::Diagram.png[align=center, title-align=center]
+image::Images/Diagram.png[align=center, title-align=center]
 
 The following scenes can be seen in the diagram:
 
@@ -48,7 +48,7 @@ This file also allows us to include some settings such as the region or if we wa
 From here, the connection is simple, you must use the *PhotonNetwork.ConnectUsingSettings* function, which will use the file we have created to manage all the configuration.
 
 .Start Screen of the Application
-image::InitScreen.png[align="center"]
+image::Images/InitScreen.png[align="center"]
 
 
 Before moving on, it is important to mention that Photon uses a system of Callbacks to manage everything that happens in the application before or after a event.
@@ -68,7 +68,7 @@ The user can join a room from the list of rooms in the Lobby or create one himse
 The Photon methods used to create and join rooms are *PhotonNetwork.CreateRoom* and *PhotonNetwork.JoinRoom* respectively.
 
 .Lobby with a new room.
-image::Lobby.png[align="center"]
+image::Images/Lobby.png[align="center"]
 
 These rooms have a number of properties that we use for the connection between players:
 

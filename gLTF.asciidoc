@@ -23,7 +23,7 @@ For the creation of Characters, we'll use the https://readyplayer.me/[ReadyPlaye
 2. Go to My Avatars and press "+" to start creating the Character.
 3. Once created, we'll download the file as gLTF and upload it to Unity. In this case it isn't needed to pass through Blender.
 
-image::CharacterCreation.gif[]
+image::Images/CharacterCreation.gif[]
 
 === Animation
 For the obtaining of Animations, we're going to use Mixamo, a platform created by Adobe.This website allows us to install Character Models and Animations, or to apply Animations to the characters we upload.
@@ -40,7 +40,7 @@ For the obtaining of Animations, we're going to use Mixamo, a platform created b
 
 6. Upload animations to the Animator and define transitions
 
-image::CharacterAnimation.gif[]
+image::Images/CharacterAnimation.gif[]
 
 == Other Assets
 Though there are many websites in the internet that are dedicated to sell assets, only a few give gLTf for free. For that same reason, we have collected a list of Assets Stores, that fulfill our needs.

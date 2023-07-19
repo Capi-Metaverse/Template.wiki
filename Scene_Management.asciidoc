@@ -45,7 +45,7 @@ The Panel has two buttons to return to the Lobby or Disconnect. It has two more 
 
 
 .Pause Menu UI
-image::PauseMenu.png[align=center, text-align=center]
+image::Images/PauseMenu.png[align=center, text-align=center]
 
 The RoomName contains the actual name of the room like "TestRoom" or "Test".
 
@@ -114,7 +114,7 @@ respectively:
 
 
 .UI Card
-image::UICard.png[align=center, text-align=center]
+image::Images/UICard.png[align=center, text-align=center]
 
 
 All this fields are fully customizable in the edit panel of the same prefab.
@@ -130,7 +130,7 @@ Each prefab has their script. The model script just check if the user interacted
 The ChatUI script just send the question to ChatGPT and writes the answer in the panel.
 
 .Chat UI
-image::AdamMenu.png[align=center, text-align=center]
+image::Images/AdamMenu.png[align=center, text-align=center]
 
 
 

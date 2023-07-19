@@ -7,7 +7,7 @@
 The settings component is an optional component of our application. This component is based on the visual aspect of the actual videogames. It consist on a UI panel with a modulable number of tabs.
 
 .Settings Menu UI
-image::SettingsMenu.png[align=center, text-align=center]
+image::Images/SettingsMenu.png[align=center, text-align=center]
 
 We have developed the following tabs:
 
@@ -23,7 +23,7 @@ The UI consist in a panel with the different tabs that were added. All this tabs
 
 
 .UI Hierarchy
-image::UIExample.png[align=center, text-align=center]
+image::Images/UIExample.png[align=center, text-align=center]
 
 
 On the other hand, the Settings Controller controls the movement of the UI Tabs, meanwhile each tab has their own script that contains the logic of that respective tab.
@@ -41,7 +41,7 @@ As we said in the introduction, this tabs controls system values like resolution
 This tab lets the user change the different keys of the application. This values are saved by PlayFab, so it updated in realtime too.
 
 .Keys UI
-image::KeysExample.png[align=center, text-align=center]
+image::Images/KeysExample.png[align=center, text-align=center]
 
 * *Interaction*: This key is used when a user is facing an interactive object.
 * *Change Camera*: This key is used when a user is in a Presentation Area so he can change the presentation camera.
@@ -57,7 +57,7 @@ This tab lets users send and accept friends requests to other users. It consist 
 * *Your requests*: This panel shows the requests received.
 
 .Friends UI
-image::Friends.png[align=center, text-align=center]
+image::Images/Friends.png[align=center, text-align=center]
 
 All the friends logic is linked with PlayFab, so users can see their Friends in realtime when they open this tab.
 
