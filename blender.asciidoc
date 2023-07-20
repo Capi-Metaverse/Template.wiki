@@ -12,21 +12,21 @@ Native import of project files from Blender is easy with Unity and does not requ
 === Global
 Consistency of scales must be maintained between the different models and programs, to avoid having to adjust them at a later stage, such as importing. It is advisable to use a scale that starts from the real one, adjusting the program units so that they correspond 1:1, facilitating the recreation of spaces as it is more intuitive. 
 
-image::AppropiateScale.gif[align=center, text-align=center]
+image::Images/AppropiateScale.gif[align=center, text-align=center]
 
 === Object
 We must avoid the distortion of the original object, for this the modifications that we introduce in the model must be made in edit mode, never in object mode. This will allow us to maintain the original scale of the object, since we will only modify the internal vertices.
 
 If this scale has been modified, we must recalculate it by [Ctrl+A] and Apply scale.
 
-image::ObjectScale.png[align=center, text-align=center]
+image::Images/ObjectScale.png[align=center, text-align=center]
 
 == Normals
 Normals are a vector perpendicular to a polygon (or to a vertex) that serves to indicate the orientation of the face of the polygon.  They tell the 3D program or the engine in which we are working how it should render the polys that form our 3D model, determining how the light hits the polygon and therefore, how it ends up looking.
 
 To ensure the correct visualization of the elements we must make sure that the direction of the normals is correct. For this we activate the Face Orientation, the visible faces are those colored in blue. In case the normals do not have the correct orientation we must recalculate them by [Edit mode ‣ Mesh ‣ Normals ‣ Recalculate Outside/Inside].
 
-image::Normals.gif[align=center, text-align=center]
+image::Images/Normals.gif[align=center, text-align=center]
 
 == Performance optimization 
 To improve the performance of the model in Unity we can apply a series of improvements to the project: 
@@ -61,7 +61,7 @@ When we have customized materials in addition to the export of the general model
 13. Export the model to gLTF. 
 14. In Unity we import the gLTF and all the texture maps. 
 
-image:: Material.gif
+image::Images/Material.gif[align=center, text-align=center]
 
 
 
