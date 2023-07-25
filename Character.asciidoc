@@ -1,0 +1,60 @@
+= Characters
+In the following points we'll explain how to create and animate characters so that we can add it to our project. Right now there are two known methods for the character creation, using the UMA character creator or with Ready Player Me. In each case we are going to use a different method to animate the characters.
+
+== Character Creator
+=== UMA
+
+=== Animation
+Before adding animations to the project, we need to download this fbx: https://capgemini-my.sharepoint.com/:u:/p/antonio-manuel_aguilera-ruiz_external/ETGh4jDhPvBGsdD$$--$$Ng1v20BuNbf-W3wZpM8COFpoooMCA?e=lG0hh4[Dude.fbx].
+
+Once done, we'll need to take the following steps:
+
+1. Go to mixamo, upload the fbx and download the animation of your choice (*without skin* and *fbx for Unity*).
+2. In Unity, import the mixamo fbx in your assets, and put it in to the Animation folder.
+3. Then open the mixamo fbx in Inspector.
+4. In the "Rig" tab, change:
+- Animation Type to "Humanoid"
+- Avatar definition to "copy from other avatar"
+- Source to "DudeAvatar" (path:Assets/UMA/Examples/Legacy Examples/Assets/Animation/Dude.fbx)
+- Apply
+
+image::Images/AnimationRig.jpg[]
+[start=5]
+. In the "Model" tab, change and Apply
+
+image::Images/AnimationModel.jpg[]
+
+[start=6]
+. In the "Animation" tab, change and Apply
+
+image::Images/AnimationAnimation.jpg[]
+
+[start=7]
+. Once modified the animation parameters, we upload the animations to the Animator and define its transitions.
+
+== Ready Player Me
+=== Creation
+For the creation of Characters, we'll use the https://readyplayer.me/[ReadyPlayerMe] website, which allows us to create gLTF avatars from pictures. 
+
+1. Sign in/up in the website.
+2. Go to My Avatars and press "+" to start creating the Character.
+3. Once created, we'll download the file as gLTF and upload it to Unity. In this case it isn't needed to pass through Blender.
+
+image::Images/CharacterCreation.gif[]
+
+=== Animation
+For the obtaining of Animations, we're going to use Mixamo, a platform created by Adobe.This website allows us to install Character Models and Animations, or to apply Animations to the characters we upload.
+
+1. Import the gLTF model to Blender 
+
+2. Export it as fbx (with Armature>Add leaf bones *deactivated*)
+
+3. Upload the fbx at the Mixamo website, select the animation we want and download it (*without skin* and *fbx for Unity*)
+
+4. Upload animation to the Animation folder in Unity
+
+5. Add Animator to the Player Model inside the Player Prefab in Resources and add the Animator Controller (This step is *Optional*, only required for new Player Prefabs)
+
+6. Upload animations to the Animator and define transitions
+
+image::Images/CharacterAnimation.gif[]

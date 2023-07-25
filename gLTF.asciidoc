@@ -13,35 +13,6 @@ To add gLTFs in Unity we need to download the https://github.com/Siccity/GLTFUti
 
 Once we've done that, we download the gLTF file we want and we import it to blender (File>Import>glTF 2.0). After this, we export it as gLTF (File>Export>glTF 2.0). This step is only needed in some cases, but it's *recommended* to follow it in order to avoid future problems in Unity.
 
-== Characters
-In the following points we'll explain how to create and animate a character so that we can add it to our project.
-
-=== Creation
-For the creation of Characters, we'll use the https://readyplayer.me/[ReadyPlayerMe] website, which allows us to create gLTF avatars from pictures. 
-
-1. Sign in/up in the website.
-2. Go to My Avatars and press "+" to start creating the Character.
-3. Once created, we'll download the file as gLTF and upload it to Unity. In this case it isn't needed to pass through Blender.
-
-image::Images/CharacterCreation.gif[]
-
-=== Animation
-For the obtaining of Animations, we're going to use Mixamo, a platform created by Adobe.This website allows us to install Character Models and Animations, or to apply Animations to the characters we upload.
-
-1. Import the gLTF model to Blender 
-
-2. Export it as fbx (with Armature>Add leaf bones *deactivated*)
-
-3. Upload the fbx at the Mixamo website, select the animation we want and download it (*without skin* and *fbx for Unity*)
-
-4. Upload animation to the Animation folder in Unity
-
-5. Add Animator to the Player Model inside the Player Prefab in Resources and add the Animator Controller (This step is *Optional*, only required for new Player Prefabs)
-
-6. Upload animations to the Animator and define transitions
-
-image::Images/CharacterAnimation.gif[]
-
 == Other Assets
 Though there are many websites in the internet that are dedicated to sell assets, only a few give gLTf for free. For that same reason, we have collected a list of Assets Stores, that fulfill our needs.
 
