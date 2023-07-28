@@ -27,7 +27,7 @@ pass:[<u>To add clothing to the character :</u>]
 - Click on *Drag Wardrobe Recipes here or click to pick* in the customization part of the character, a new window will appear with a set of clothes (already imported via UMA).
 - It's possible to add new clothes with other assets in the Unity Asset Store.
 
-image::images/UMAClothes.png[align="center"]
+image::Images/UMAClothes.png[align="center"]
 
 Every time there's a change, the character is updated. All values (dimension, clothes, race, colors) are store in a variable called a *Recipe*. This variable is important because it allows us to load the character after saving it and to not lose all of our changes.
 
