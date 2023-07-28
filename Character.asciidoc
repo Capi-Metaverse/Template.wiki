@@ -2,7 +2,52 @@
 In the following points we'll explain how to create and animate characters so that we can add it to our project. Right now there are two known methods for the character creation, using the UMA character creator or with Ready Player Me. In each case we are going to use a different method to animate the characters.
 
 == Character Creator
+
+
 === UMA
+
+pass:[<u>UMA = Unity Multipurpose Avatar</u>]
+
+After downloading the package (UMA2), scripts, models, prefabs are imported.
+
+- Models are characters and clothes. Chracters can be HumanMale, HumanFemale...
+- Scripts and prefabs can generate avatar and morphing them.
+
+pass:[<u>In order to create an avatar in the application we have to follow some steps </u>]:
+
+1. In a Unity Scene, drag "UMA_DCS" from the UMA's Prefabs.
+2. Create a UMA GameObject *New Dynamic Character Avatar*, it will already ahve the component script "UMAscript" which allows to modify our charcater's dimensions, the script Dynamic Character Avatar to apply a model (HumanMaleDCS, Humane Female DCS...) to the character or to change/put on some clothes in the Customization part. An Animator also appears in the character Inspector, it will be necessary for the movement.
+
+Following those two lines a character will appear.
+
+All values link to the character's dimension and clothes can be modify by codes which allow the creation of a character creator.
+
+pass:[<u>To add clothing to the character :</u>]
+
+- Click on *Drag Wardrobe Recipes here or click to pick* in the customization part of the character, a new window will appear with a set of clothes (already imported via UMA2).
+- It's possible to add new clothes with other assets in the Unity Asset Store.
+
+Every time there's a change, the character is updated. All values (dimension, clothes, race, colors) are store in a variable called a *Recipe*. This variable is important because it allows us to load the character after saving it and to not lose all of our changes.
+
+pass:[<u>Lexical</u>] :
+
+All methods must be applied to the variable that defines the character (here it will be called "character").
+
+- *avatar* is a method useful to get the avatar of the character, it's from this that we can modify the character.
+
+- *GetDNA()* is a method (after character.avatar) from the class DnaSetter which contains all the data (from UMAscript) to modify our character dimension after using the method. It's a dictionnary.
+
+- *Set(_value_)* is a method that change the value of a given variable of the character.avatar's DNA . (example : if we have set dna as the dictionnary which contains the data from the previous method then dna["height"].Set(value) will modify the given variable (here height) of the character)
+
+- *SetSlot(_string_, _variable_)* is a method (after character.avatar) that apply clothes/hair/beard to a character. (example : character.avatar.SetSlot("Shirt", FemaleShirt) will apply a FemaleShirt to the character, it can't be applied to an other part of the body than "Shirt")
+
+- *SetColor (_string_, _variable of  a color_)* is a method similar to the previous one but to apply the color of the Hair&Beard and Skin. the line of code must be followed by the *UptadeColor(true)* method (after character.avatar) to validate the changing of color.
+
+- *ClearSlot(_string_)* is a method (after character.avatar) that take for string the part of the body where we want to remove the object (Hair, clothes...). It must be used before a *SetSlot* method otherwise it will appear problems (several clothes to a same part of the body, we won't see the changes)
+
+- *Build Character()* is a method (after character.avatar) that is necessary to uptade our characted and apply the changes that we made.
+
+
 
 === Animation
 Before adding animations to the project, we need to download this fbx: https://capgemini-my.sharepoint.com/:u:/p/antonio-manuel_aguilera-ruiz_external/ETGh4jDhPvBGsdD$$--$$Ng1v20BuNbf-W3wZpM8COFpoooMCA?e=lG0hh4[Dude.fbx].
