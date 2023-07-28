@@ -63,16 +63,16 @@ Once done, we'll need to take the following steps:
 - Source to "DudeAvatar" (path:Assets/UMA/Examples/Legacy Examples/Assets/Animation/Dude.fbx)
 - Apply
 
-image::Images/AnimationRig.jpg[]
+image::Images/AnimationRig.jpg[align="center"]
 [start=5]
 . In the "Model" tab, change and Apply
 
-image::Images/AnimationModel.jpg[]
+image::Images/AnimationModel.jpg[align="center"]
 
 [start=6]
 . In the "Animation" tab, change and Apply
 
-image::Images/AnimationAnimation.jpg[]
+image::Images/AnimationAnimation.jpg[align="center"]
 
 [start=7]
 . Once modified the animation parameters, we upload the animations to the Animator and define its transitions.
@@ -85,7 +85,7 @@ For the creation of Characters, we'll use the https://readyplayer.me/[ReadyPlaye
 2. Go to My Avatars and press "+" to start creating the Character.
 3. Once created, we'll download the file as gLTF and upload it to Unity. In this case it isn't needed to pass through Blender.
 
-image::Images/CharacterCreation.gif[]
+image::Images/CharacterCreation.gif[align="center"]
 
 === Animation
 For the obtaining of Animations, we're going to use Mixamo, a platform created by Adobe.This website allows us to install Character Models and Animations, or to apply Animations to the characters we upload.
@@ -102,4 +102,4 @@ For the obtaining of Animations, we're going to use Mixamo, a platform created b
 
 6. Upload animations to the Animator and define transitions
 
-image::Images/CharacterAnimation.gif[]
+image::Images/CharacterAnimation.gif[align="center"]
