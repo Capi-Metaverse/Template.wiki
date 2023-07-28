@@ -1,4 +1,3 @@
-= Settings
 :description: Information about the Settings component in the Metaverse. 
 :toc:
 

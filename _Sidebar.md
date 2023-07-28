@@ -1,7 +1,7 @@
 # Overview
 # Quick start	 
 
- [Getting Started](GettingStarted)	
+ [Getting Started](Getting-Started)	
 
  [Character](Character)
 
@@ -23,9 +23,9 @@
 
  [Settings](Settings)
 
- [Game Managers](GameManagers)
+ [Game Managers](Game-Managers)
 
- [Scene Management](Scene_Management)
+ [Scene Management](Scene-Management)
  
 # Others
 

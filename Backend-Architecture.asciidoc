@@ -1,4 +1,3 @@
-= Backend Architecture
 José María Espín Jiménez
 :description: Information about Backend Architecture, technology and references. 
 :toc:

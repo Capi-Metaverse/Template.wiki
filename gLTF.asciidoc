@@ -1,4 +1,3 @@
-= gLTF
 Antonio Manuel Aguilera Ruiz
 :description: Information about gLTF and how it's implemented in our project.
 :toc:

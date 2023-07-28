@@ -1,4 +1,3 @@
-= Game Managers - Implementation
 José María Espín Jiménez
 :description: Information about Project Structure and Photon. 
 :toc:
