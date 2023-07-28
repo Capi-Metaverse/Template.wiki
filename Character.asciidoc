@@ -1,6 +1,7 @@
 :description: Information about the Characters and how to animate them. 
 :toc:
 
+== Introduction
 In the following points we'll explain how to create and animate characters so that we can add it to our project. Right now there are two known methods for the character creation, using the UMA character creator or with Ready Player Me. In each case we are going to use a different method to animate the characters.
 
 == Character Creator

@@ -3,6 +3,7 @@
 
 toc::[]
 
+== Introduction
 The login has a common (visual) interface for all the components that form it and a common (code) interface for the reuse of functions.
 
 - The common visual interface consists of a backgraund and a series of messages to provide feedback to users.
