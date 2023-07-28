@@ -3,31 +3,31 @@
 
  [Getting Started](GettingStarted)	
 
- [Character](Character.asciidoc)
+ [Character](Character)
 
 # Technologies
 
- [gLTF](gLTF.asciidoc)
+ [gLTF](gLTF)
 
- [Blender](Blender.asciidoc)
+ [Blender](Blender)
 
- [Photon Implementation](Photon-Implementation.asciidoc)	
+ [Photon Implementation](Photon-Implementation)	
 
 # Application functionalities 	
 
- [Login](Login.asciidoc)
+ [Login](Login)
 
- [Lobby](Login.asciidoc)
+ [Lobby](Login)
 
- [Player](Player.asciidoc)
+ [Player](Player)
 
- [Settings](Settings.asciidoc)
+ [Settings](Settings)
 
- [Game Managers](GameManagers.asciidoc)
+ [Game Managers](GameManagers)
 
- [Scene Management](Scene_Management.asciidoc)
+ [Scene Management](Scene_Management)
  
 # Others
 
- [Backend Architecture](Backend-Architecture.asciidoc)
+ [Backend Architecture](Backend-Architecture)
 
