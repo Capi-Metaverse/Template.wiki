@@ -1,4 +1,3 @@
-Antonio Manuel Aguilera Ruiz and Nicolas Cabourdin
 :description: Information about the Characters and how to animate them. 
 :toc:
 
