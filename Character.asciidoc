@@ -69,7 +69,8 @@ image::Images/AnimationRig.jpg[align="center"]
 [start=5]
 . In the "Model" tab, change and Apply
 
-image::Images/AnimationModel.jpg[align="center"]
+[align="center"]
+image::Images/AnimationModel.jpg
 
 [start=6]
 . In the "Animation" tab, change and Apply
