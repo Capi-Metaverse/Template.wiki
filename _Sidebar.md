@@ -1,7 +1,7 @@
 # Overview
 # Quick start	 
 
- [Getting Started](GettingStarted.asciidoc)	
+ [Getting Started](GettingStarted)	
 
  [Character](Character.asciidoc)
 
