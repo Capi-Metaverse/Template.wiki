@@ -1,4 +1,4 @@
-= Characters
+
 In the following points we'll explain how to create and animate characters so that we can add it to our project. Right now there are two known methods for the character creation, using the UMA character creator or with Ready Player Me. In each case we are going to use a different method to animate the characters.
 
 == Character Creator
@@ -8,9 +8,9 @@ In the following points we'll explain how to create and animate characters so th
 
 pass:[<u>UMA = Unity Multipurpose Avatar</u>]
 
-After downloading the package (UMA2), scripts, models, prefabs are imported.
+After downloading the package (https://github.com/umasteeringgroup/UMA[UMA]), scripts, models, prefabs are imported.
 
-- Models are characters and clothes. Chracters can be HumanMale, HumanFemale...
+- Models are characters and clothes. Characters can be HumanMale, HumanFemale...
 - Scripts and prefabs can generate avatar and morphing them.
 
 pass:[<u>In order to create an avatar in the application we have to follow some steps </u>]:
@@ -24,8 +24,10 @@ All values link to the character's dimension and clothes can be modify by codes 
 
 pass:[<u>To add clothing to the character :</u>]
 
-- Click on *Drag Wardrobe Recipes here or click to pick* in the customization part of the character, a new window will appear with a set of clothes (already imported via UMA2).
+- Click on *Drag Wardrobe Recipes here or click to pick* in the customization part of the character, a new window will appear with a set of clothes (already imported via UMA).
 - It's possible to add new clothes with other assets in the Unity Asset Store.
+
+image::images/UMAClothes.png[align="center"]
 
 Every time there's a change, the character is updated. All values (dimension, clothes, race, colors) are store in a variable called a *Recipe*. This variable is important because it allows us to load the character after saving it and to not lose all of our changes.
 
