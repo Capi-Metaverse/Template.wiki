@@ -1,10 +1,20 @@
 :description: Information about the Packages used in the project. 
 :toc:
 
+== Unity Version
+2021.3.12f1
+
 == Main Packages
 === Inworld
+The https://docs.inworld.ai/docs/tutorial-integrations/Unity/[Inworld AI Unity SDK] is a powerful cross-platform virtual character integration plugin for Unity. With this plugin, you can easily add virtual characters to your Unity scene and communicate with them.
+
 === UMA
+The https://github.com/umasteeringgroup/UMA[Unity Multipurpose Avatar System] is a free character creation and modification system with lots of cool features
+
 === Rock VR
+
+https://github.com/RockVR/VRCapture[VR Capture] will help developers enable video recording/live streaming in VR game from any position and angle. Our mission is to help people capture and share their VR experiences easily.
+
 == Packages List
 
 [cols="1,1"]
@@ -35,9 +45,52 @@
 |GLTFUtility
 |0.6.0
 
+|Entities
+|0.51.1
+
+|JetBrains Rider Editor 
+|3.0.15
+
+|Localization
+|1.3.2
+
+|Mono Cecil
+|1.11.4 
+
+|Newtonsoft Json
+|3.1.0
+
+|Post Processing
+|3.2.2
+
+|ProGrids
+|3.0.3  
+
+|Test Framework
+|1.1.33
+
+|Timeline
+|1.6.4
+
+|Unity UI
+|1.0.0
+
+|Version Control
+|1.17.2
+
+|Visual Scripting
+|1.17.8
+
+|Visual Studio Code Editor
+|1.2.5
+
+|Visual Studio Editor
+|2.0.16
+
 |Apartment Kit
-|Unity Version 2020.3.40f1
+|
 |===
 
-== Packages Comptabilities
+
+
 
