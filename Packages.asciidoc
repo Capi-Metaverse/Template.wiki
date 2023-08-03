@@ -6,15 +6,38 @@
 === UMA
 === Rock VR
 == Packages List
-- Photon
-- PlayFab
-- Inworld
-- UMA 
-- RockVR
-- TextMeshPro
-- Probuilder
-- GLTFUtility
-- Apartment Kit - Brick Project Studio - Unity Version 2020.3.40f1
--
+
+[cols="1,1"]
+|===
+|Packages |Version
+
+|Photon
+|1.1.5.643
+
+|PlayFab
+|SDK 2.160.230306
+
+|Inworld
+|2.1.10
+
+|UMA 
+|2.12.0
+
+|RockVR
+|1.1
+
+|TextMeshPro
+|3.0.6
+
+|Probuilder
+|5.0.6
+
+|GLTFUtility
+|0.6.0
+
+|Apartment Kit
+|Unity Version 2020.3.40f1
+|===
 
 == Packages Comptabilities
+
