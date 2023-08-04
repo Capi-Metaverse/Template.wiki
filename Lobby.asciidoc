@@ -2,6 +2,8 @@
 :toc:
 
 toc::[]
+
+== Introduction
 In the Lobby section is where we connect to our Phothon Fusion server, it is formed by 2 panels (LobbyPanel and RoomPanel), 
 a script that controls the changes between them called PanelLobbyManager and a script that controls the functionality of the whole Lobby called LobbyManager.
 

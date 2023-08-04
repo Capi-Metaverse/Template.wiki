@@ -1,0 +1,9 @@
+:description: Information about the Platforms in which the project works correctly. 
+:toc:
+
+== Introduction
+== Desktop
+
+== WebGL
+
+== VR
