@@ -1,0 +1,8 @@
+:toc:
+
+toc::[]
+
+== Introduction
+The paint consists of a panel, where users can paint and upload images, the intention is to use it as a support for an explanation, for example to emphasize a specific information within a diagram, it is functional for a single user as well as for a multiplayer system.
+
+image::Images/giftPaint.gif[]
