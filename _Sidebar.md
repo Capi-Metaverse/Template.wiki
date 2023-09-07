@@ -1,37 +1,39 @@
 # Overview
-# Quick start	 
 
- [Getting Started](Getting-Started)	
+# Quick start
 
- [Character](Character)
+[Getting Started](Getting-Started)
 
- [Packages](Packages)
+[Character](Character)
 
- [Platforms](Platforms)
+[Packages](Packages)
+
+[Platforms](Platforms)
 
 # Technologies
 
- [gLTF](gLTF)
+[gLTF](gLTF)
 
- [Blender](Blender)
+[Blender](Blender)
 
- [Photon Implementation](Photon-Implementation)	
+[Photon Implementation](Photon-Implementation)
 
-# Application functionalities 	
+[Paint](Paint)
 
- [Login](Login)
+# Application functionalities
 
- [Lobby](Login)
+[Login](Login)
 
- [Player](Player)
+[Lobby](Login)
 
- [Settings](Settings)
+[Player](Player)
 
- [Game Managers](Game-Managers)
+[Settings](Settings)
 
- [Scene Management](Scene-Management)
- 
+[Game Managers](Game-Managers)
+
+[Scene Management](Scene-Management)
+
 # Others
 
- [Backend Architecture](Backend-Architecture)
-
+[Backend Architecture](Backend-Architecture)
