@@ -82,6 +82,41 @@ image::Images/AnimationAnimation.jpg[align="center"]
 [start=7]
 . Once modified the animation parameters, we upload the animations to the Animator and define its transitions.
 
+=== Clothes Creation for UMA
+
+pass:[<u>Bibliography</u>] : 
+
+- Creation of clothes + exportation to Unity : https://www.youtube.com/watch?v=BVMR4NEr0RY[Video 1]
+- Convert blender or fbx file to Wardrobe : https://www.youtube.com/watch?v=7wklwssOWB4&t=449s[Video 2]
+- An other war to convert to Wardrobe : https://www.youtube.com/watch?v=iylkvjkE-go[Video 3]
+
+There are different ways to export files from blender to Unity.
+The first one is via a *fbx file*, with the following parameters :
+
+image::Images/Clothes Creation Blender.png[align="center"]
+
+The second one is to export it as a *Blender file* (.blend) with the button "Save as".
+
+Then, to import it in Unity, we can drag our file to a folder we want.
+
+In this same folder we need to create a *UMA Material* : Create -> UMA -> Core -> Material
+In this UMA material we can add a Unity Material (for the color). We can also use an already existing Uma Material.
+
+After this we can create our Slot, Overlay and Wardrobe thanks to the Slot Builder.
+
+In Material : We put our UMA Material
+In Folder : The one we want
+In Slot Mesh : The .blend file or .fbx file that we have imported from Blender
+Don't forget to tick "Create Overlay", "Create Wardrobe Recipe", "Add to Global Library" cases.
+
+Issues : 
+
+- with the .blend file : the Slot isn't well build
+- with the .fbx file : the Slot isn't well build, and the warning "The slot's size is ver small".. but we can change it.
+
+Even if we have problems Overlays, Slot and Wardrobe are still created. In the Wardrobe, we have to drag races that will be able to put the creating clothe on and in which part of the body. Here, we can see the slot problem. Compare to other wardrobe there is the Slot section while in ours there is not.
+
+
 == Ready Player Me
 === Creation
 For the creation of Characters, we'll use the https://readyplayer.me/[ReadyPlayerMe] website, which allows us to create gLTF avatars from pictures. 
@@ -108,3 +143,4 @@ For the obtaining of Animations, we're going to use Mixamo, a platform created b
 6. Upload animations to the Animator and define transitions
 
 image::Images/CharacterAnimation.gif[align="center"]
+
