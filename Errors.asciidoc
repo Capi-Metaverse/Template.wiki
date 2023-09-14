@@ -1,0 +1,10 @@
+:description: Information about the errors that can appear and the ways to solve them. 
+:toc:
+
+toc::[]
+
+== Errors & Solutions
+=== Error 1
+"Assembly 'Library/ScriptAssemblies/Unity.PlasticSCM.Editor.dll' will not be loaded due to errors: Reference has errors 'unityplastic'".
+
+*Solution*:  Go to *PlayerSettings>Player>OtherSettings* and disable *Assembly Version Validation*.
