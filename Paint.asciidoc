@@ -47,6 +47,8 @@ image::Images/giftPaint.gif[]
 
 https://capgemini-my.sharepoint.com/:u:/p/antonio-manuel_aguilera-ruiz_external/ERlIOUMoAs1Mo4D0pGDr8J0BwsxQDlnogS7L7j8p0N6wGQ?e=7vQzdi
 
+== Errors & Solutions
+*Error 1*: "Assembly 'Library/ScriptAssemblies/Unity.PlasticSCM.Editor.dll' will not be loaded due to errors: Reference has errors 'unityplastic'".
 
-
+*Solution 1*:  Go to *PlayerSettings>Player>OtherSettings* and disable *Assembly Version Validation*
 
