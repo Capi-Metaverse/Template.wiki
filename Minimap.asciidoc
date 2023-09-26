@@ -1,0 +1,18 @@
+:toc:
+
+toc::[]
+
+== Introduction
+
+This package contains two prefabs, one for the minimap and the other for the camera. +
+The general structure of the minimap prefab consists of a canvas panel with two UI elements, the map and its border. This prefab has the minimap manager that will prepare everything in the scene.
+
+== Features
+
+* *Easy to set up minimap*
+* *Users and scene elements can be seen in the map*
+* *Colleages are highlighted in the map*
+
+== How to start
+
+*In Progress*
