@@ -1,0 +1,41 @@
+= Maps HDRI
+Antonio Manuel Aguilera Ruiz
+:description: Information regarding the creation of an HDRI with Google Maps
+:toc:
+
+== What is an HDRI?
+
+An *HDRI*, which stands for _High Dynamic Range Image_, is a *360° image* that is wrapped around an image or even a 3D model for lighting and background purposes. It is created by mixing several images of the same scene with different exposures.
+
+== How to create it?
+=== Software Required
+* https://www.blender.org/download/[Blender 3.4]
+*  https://renderdoc.org/builds[RenderDoc 1.25] (Do not use a newer version than 1.25!)
+* https://github.com/eliemichel/MapsModelsImporter/releases/tag/v0.6.2[Maps Models Importer v0.6.2]
+* Google Chrome (last version) -- or Microsoft Edge
+
+=== Steps
+==== 1. Installation
+Install the required software versions.
+
+Once all has been installed, open *Blender*, create a new project and open the tab *Edit*>*Preferences*>*Add-ons*,press the *Install* button and select its checkbox to enable it.
+
+Simultaneosly, create a shortcut for Chrome that points to:
+`C:\Windows\System32\cmd.exe /c "SET RENDERDOC_HOOK_EGL=0 && START "" ^"C:\Program Files (x86)\Google\Chrome\Application\chrome.exe^" --disable-gpu-sandbox --gpu-startup-dialog"`
+
+==== 2. Obtaining the Map
+==== 3. Creating the HDRI
+==== 4. Inserting the Skybox in Unity
+
+
+=== More info
+* https://github.com/eliemichel/MapsModelsImporter?tab=readme-ov-file[Maps Models Importer Github]
+* https://www.youtube.com/watch?v=X6Q7dbtXVZQ[Importing Actual 3D Models From Google Maps]
+* https://www.youtube.com/watch?v=XC1eT6XEZWE[Create your own HDRIs in Blender (Tutorial)]
+* https://www.youtube.com/watch?v=phcHX5JSCpI[Aprende a hacer una ciudad con Blender y Google Maps]
+
+
+
+
+
+
