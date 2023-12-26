@@ -1,5 +1,3 @@
-= Maps HDRI
-Antonio Manuel Aguilera Ruiz
 :description: Information regarding the creation of an HDRI with Google Maps
 :toc:
 
