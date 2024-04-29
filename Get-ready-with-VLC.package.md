@@ -16,3 +16,5 @@ Inside of Package Manager we go to UnityRegistry and we can either add from a gi
 
 
 5. Añadir layers y tags necesarias: Interact e interactive en todos los objetos intereactables como las puertas
+
+![image](https://github.com/Capi-Metaverse/Template/assets/119490912/5e3ad23f-a90f-4eb2-9f83-9503b6a65650)
