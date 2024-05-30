@@ -34,4 +34,14 @@ Every user has the possibility to create more than one profile (3 MAX), the user
 
 ![image](https://github.com/Capi-Metaverse/Template/assets/119490912/97983e19-0ce6-489f-9ef6-330e5e0eaacf)
 
+##  Platform selection
+
+The user has the possibility to select the desktop mode or the Virtual Reality mode
+
+![image](https://github.com/Capi-Metaverse/Template/assets/119490912/1f30823f-f274-4d2e-8682-55d74b046be8)
+
+##  HUB
+
+![image](https://github.com/Capi-Metaverse/Template/assets/119490912/6dc8db66-aa78-4fcd-bb99-bcc49130780c)
+
 
