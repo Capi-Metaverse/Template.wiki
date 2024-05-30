@@ -26,10 +26,11 @@ Now you can continue, the app will ask the user for some key information to set 
 
 Continue to create the electronic profile based on blockchain technologies. This will provide the user multiple opportunities inside the app, sign documents, buy or execute transactions for different applications and more.
 
-Every user has the possibility to create more than one profile, the user needs to put the next data to define the profile:
+Every user has the possibility to create more than one profile (3 MAX), the user needs to put the next data to define the profile:
 
 * Profile name
 * Income (the amount of cryptocurrency you have avaible to operate)
+* Profile photo
 
 ![image](https://github.com/Capi-Metaverse/Template/assets/119490912/97983e19-0ce6-489f-9ef6-330e5e0eaacf)
 
