@@ -9,7 +9,7 @@ https://inworld.ai/[Inworld] was founded by leading experts and pioneers in the 
 image::Images/InworldLogo.jpg[align="center",height="50%",width="50%"]
 
 Inworld is free to get started with 5,000 API interactions included per month at zero cost. When the interactions are over, you can wait for the next month or pay some of their plans.
-Inworld includes integrations with [Eleven Labs](Eleven-Labs).
+Inworld includes integrations with https://github.com/Capi-Metaverse/Template/wiki/Eleven-Labs[Eleven Labs].
 
 == How to use it?
 First do you need to install it to the Unity Project through the https://assetstore.unity.com/packages/tools/behavior-ai/ai-npc-engine-v3-dialogue-behavior-for-unity-inworld-229406[Unity Asset Store]

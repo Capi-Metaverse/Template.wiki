@@ -28,16 +28,16 @@ When cloning the application, the packages necessary for operation are installed
 We have a generalised template, with a defined scenario, in which you can see how the application works, the life cycle and some of its features.
 
 === Login
-The template contains a https://github.com/pedrokaskiscapgeminis/Template/wiki/Login[*Login*], which is connected to PlayFab, in order to keep track of the users.
+The template contains a https://github.com/Capi-Metaverse/Template/wiki/Login[*Login*], which is connected to PlayFab, in order to keep track of the users.
 
 === Lobby
 
-https://github.com/pedrokaskiscapgeminis/Template/wiki/Lobby[*Lobby*], is connected to photon fusion, with this we create the different instances where users can connect to each other. 
+https://github.com/Capi-Metaverse/Template/wiki/Lobby[*Lobby*], is connected to photon fusion, with this we create the different instances where users can connect to each other. 
 
 === Scene
 
-The https://github.com/pedrokaskiscapgeminis/Template/wiki/Scene_Management[*Scene*] is where users can interact with their environment and other users, they can move, talk and do different activities.
+The https://github.com/Capi-Metaverse/Template/wiki/Scene_Management[*Scene*] is where users can interact with their environment and other users, they can move, talk and do different activities.
 
 == Next Steps
 
-You have a more extensive documentation explaining the functionality of each part. E.g https://github.com/pedrokaskiscapgeminis/Template/wiki/Backend-Architecture[Backend-Architecture].
+You have a more extensive documentation explaining the functionality of each part. E.g https://github.com/Capi-Metaverse/Template/wiki/Backend-Architecture[Backend-Architecture].
