@@ -55,14 +55,15 @@ Finally, the remaining properties were set to the following values:
 - *Style*: 0%
 
 Example with the specified properties:
+
 - Spanish:
 
-audio::Audios/Tutorial1ES.mp3[]
+audio::Audios/Tutorial1ES.wav[]
 
 - French:
 
-audio::Audios/Tutorial1FR.mp3[]
+audio::Audios/Tutorial1FR.wav[]
 
 - English: 
 
-audio::Audios/Tutorial1EN.mp3[]
+audio::Audios/Tutorial1EN.wav[]
