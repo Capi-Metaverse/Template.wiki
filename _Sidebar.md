@@ -20,6 +20,10 @@
 
 [Paint](Paint)
 
+# AI
+[Eleven Labs](Eleven-Labs)
+[Inworld](Inworld)
+
 # Application functionalities
 
 [Login](Login)

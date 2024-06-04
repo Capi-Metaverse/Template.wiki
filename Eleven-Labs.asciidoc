@@ -1,0 +1,15 @@
+= Eleven Labs
+Antonio Manuel Aguilera Ruiz
+:description: Information regarding the creation of NPC voice using Eleven Labs AI.
+:toc:
+
+== What is an Eleven Labs?
+https://elevenlabs.io/[Eleven Labs] is a company whose AI voice generator allows users to convert text to speech with a large selection of voices and languages.
+
+Each month they give 10000 tokens (~10 min audio) to do free conversions. In case you reach the limit, you'll need to wait till next month or pay one of its plans.
+
+This software also allows voice cloning to create the most realistic digital replica of your voice or access to the Dubbing Studio for more control over translation & timing. In order to access these features, it is requiered to pay a subscription.
+
+== How to use it?
+
+=== Steps
