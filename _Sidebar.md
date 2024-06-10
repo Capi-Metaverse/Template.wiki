@@ -20,6 +20,8 @@
 
 [Paint](Paint)
 
+[Virtual Reality](Virtual-Reality)
+
 # AI
 [Eleven Labs](Eleven-Labs)
 
