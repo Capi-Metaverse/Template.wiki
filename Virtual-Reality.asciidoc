@@ -22,4 +22,32 @@ The left and right controllers are responsible for converting the input from the
 
 To enhance the immersion, the visual aspect of the controllers seen from the virtual reality has been modified. The https://drive.google.com/file/d/10b39IekUdpBHlcTslZ-BlNRyH5uqPUe1/view[Oculus Hands Unity Package] provides hands models and a lot of animations for them. We can exchange the aforementioned controllers for human hands that make animations depending on the button using the created script 'AnimateHandOnInput'.
 
+[source, C#]
+----
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.InputSystem;
+
+public class AnimateHandOnInput : MonoBehaviour
+{
+    public InputActionProperty pinchAnimationAction; //add interaction/activate value
+    public InputActionProperty gripAnimationAction;  ///add interaction/select value
+    public Animator handAnimator;
+
+    void Update()
+    {
+        float triggerValue = pinchAnimationAction.action.ReadValue<float>();
+        handAnimator.SetFloat("Trigger", triggerValue);
+
+        float gripValue = gripAnimationAction.action.ReadValue<float>();
+        handAnimator.SetFloat("Grip", gripValue);
+
+    }
+
+}
+
+----
+
+
 
