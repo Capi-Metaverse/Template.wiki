@@ -17,6 +17,7 @@ Install XR Interaction Toolkit, by default version 2.0.4 is usually installed bu
 Once the OpenXR packages and the Interaction Toolkit are installed, we can proceed to assemble our character.
 The 'character' consists of an 'XR Rig' that is responsible for making the character the height of the player and cause you can walk using your feet in the 3D environment. Inside the 'XR Rig' are nested the different 'GameObjects' needed. These are:
 A camera that carries a component called the 'Tracked Pose Driver' that makes it possible for Unity's camera to follow your actual head movements when you have the VR headset on.
+WARNING: If you want to teleport the VR Character you have to teleport the 'XR Origin' GameObject, if you teleport the main father, it may not work.
 
 The left and right controllers are responsible for converting the input from the controllers into actions for Unity. These actions include; 'direct interactor', responsible for interacting with objects when the 'collider' of the controller enters an interacting object, the 'ray interactor' that allows you to do the same as the previous one, but at a distance thanks to a ray that comes out of the controllers and the 'teleport interactor', responsible for teleporting to the selected location based on where you are pointing.
 
@@ -48,6 +49,15 @@ public class AnimateHandOnInput : MonoBehaviour
 }
 
 ----
+
+This script must be placed in the 'prefab' of the left and right hands, passing as parameters the actions of pressing the 'trigger' and the side button of the controller of each hand respectively, as well as the 'animator' of each one of these.
+
+= Teleportation area
+
+To create an area in which the character can teleport using the controls we must assign to the corresponding floor the component 'teleportation area', to which we must pass the 'collider' of the floor and change the 'Interaction Layer Mask' to teleport. This Layer is in charge of determining with which objects the 'raycast' of hands interact with the floor, if it is not changed from the default, the teleportation will be performed with the same input as grabbing objects.
+
+= Interactable objects
+
 
 
 
