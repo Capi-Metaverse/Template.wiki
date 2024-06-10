@@ -56,7 +56,8 @@ This script must be placed in the 'prefab' of the left and right hands, passing 
 = Teleportation area
 
 To create an area in which the character can teleport using the controls we must assign to the corresponding floor the component 'teleportation area', to which we must pass the 'collider' of the floor and change the 'Interaction Layer Mask' to teleport. This Layer is in charge of determining with which objects the 'raycast' of hands interact with the floor, if it is not changed from the default, the teleportation will be performed with the same input as grabbing objects.
-![image](https://github.com/Capi-Metaverse/Template/assets/151027495/9dcaf628-6a3f-4bfd-9df9-8a5f75c32839)
+![tp area](https://github.com/Capi-Metaverse/Template/assets/151027495/c9a62630-84f3-48ce-8983-030212115b93)
+
 
 = Interactable objects
 
