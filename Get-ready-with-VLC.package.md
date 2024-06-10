@@ -17,8 +17,8 @@ Inside of Package Manager we go to UnityRegistry and we can either add from a gi
 ![image](https://github.com/Capi-Metaverse/Template/assets/119490912/f7ee3ebb-aa43-43f7-8e80-c07894ce7084)
 
 
-5. Añadir layers y tags necesarias: Interact e interactive en todos los objetos intereactables como las puertas
+5. Drag the VLC.package to the Assets folder  and import the package
+
+6. Añadir layers y tags necesarias: Interact e interactive en todos los objetos intereactables como las puertas
 
 ![image](https://github.com/Capi-Metaverse/Template/assets/119490912/5e3ad23f-a90f-4eb2-9f83-9503b6a65650)
-
-6. Drag the VLC.package to the Assets folder  and import the package
