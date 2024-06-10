@@ -2,6 +2,7 @@
 
 === Step 0
 From Unity, in the options tab at the top, go to 'Window' and access the 'Package Manager' Then click at the cross at top left and select 'add package from git URL' or 'add package from name'.
+
 ![image](https://github.com/Capi-Metaverse/Template/assets/151027495/4fdb3b32-9a52-4d2f-a86d-35e1cf773bf5)
 
 === Step 1
@@ -11,7 +12,8 @@ Install the XR Plugin Management, version 4.4.1 or higher com.unity.xr.managemen
 Install OpenXR Plugin, version 1.5.3 com.unity.xr.openxr has been installed although each version improves multiple details of the previous ones, it is advisable to stay in a stable version for the correct operation of the package.
 
 === Step 3
-Install XR Interaction Toolkit, by default version 2.0.4 is usually installed but in this case it has been updated to version 3.0.1 com.unity.xr.interaction.toolkit as it allows the installation of 'starter assets' very useful to check the correct functioning of the virtual reality packages. In addition, the VR 'character' that comes in the demo scene can be used as a base for the one you want to create. https://docs.unity3d.com/Packages/com.unity.xr.interaction.toolkit@3.0/manual/installation.html[Unity Interaction Toolkit manual]
+Install XR Interaction Toolkit, by default version 2.0.4 is usually installed but in this case it has been updated to version 3.0.1 com.unity.xr.interaction.toolkit as it allows the installation of 'starter assets' very useful to check the correct functioning of the virtual reality packages. In addition, the VR 'character' that comes in the demo scene can be used as a base for the one you want to create. 
+https://docs.unity3d.com/Packages/com.unity.xr.interaction.toolkit@3.0/manual/installation.html[Unity Interaction Toolkit manual]
 
 = VR Character
 
@@ -56,10 +58,18 @@ This script must be placed in the 'prefab' of the left and right hands, passing 
 = Teleportation area
 
 To create an area in which the character can teleport using the controls we must assign to the corresponding floor the component 'teleportation area', to which we must pass the 'collider' of the floor and change the 'Interaction Layer Mask' to teleport. This Layer is in charge of determining with which objects the 'raycast' of hands interact with the floor, if it is not changed from the default, the teleportation will be performed with the same input as grabbing objects.
-![tp area](https://github.com/Capi-Metaverse/Template/assets/151027495/c9a62630-84f3-48ce-8983-030212115b93)
 
+![tp area](https://github.com/Capi-Metaverse/Template/assets/151027495/36433e84-14ce-476e-a14e-01eb8b76c604)
 
 = Interactable objects
+
+To make an object grabbable it is necessary to add the 'XR Grab Interactable' component, which needs to be passed as a parameter the 'collider' of the object. A rigidbody without gravity or kinematic is also needed, however this will be added only if 'XR Grab Interactable' is added. To add gravity to an object when is dropped is needed to check the 'Force Gravity on Detach' option.
+
+Within the component functions we can select if we want the object to be grabbed with one or two hands using the 'Select Mode' option (Single or multiple), the 'Movement Type', which is recommended to be set to 'velocity Tracking' for greater fidelity with real life, or if we want the object to be grabbed freely or cause the hand to adapt to a specific position using the 'Dynamic attach' option. Using 'Far-Near interaction' selector is posible to decide if the object can be grabbed from the distance or only when the virtual hand collides.
+
+Also to add new functionalities related with interactable objets there are Interactable Events, like do anything on Grab or on Drop an object.
+
+![image](https://github.com/Capi-Metaverse/Template/assets/151027495/96274b10-a685-45bb-8dbc-4a2944389f1f)
 
 
 
