@@ -1,3 +1,5 @@
+This page will talk about how to install all the necessary packages for the correct functioning of a Unity OpenXR virtual reality project. Also, we will explain how to create a character, how to make it able to move through a 3d environment and how to make it able to interact and grab objects from that environment.
+
 == Virtual Reality package installation
 
 === Step 0
